@@ -1,0 +1,62 @@
+name: Build CueToCare
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  content:
+    name: Validate questions
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install jsonschema reportlab
+      - name: Validate full-format batch B001
+        run: python3 question-bank/tools/build_batch.py B001 question-bank/authoring/batch_001
+      - name: App question file is up to date
+        run: python3 tools/build_content.py --check
+
+  android:
+    name: Build APK
+    needs: content
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Set version
+        run: |
+          echo "VERSION_CODE=${{ github.run_number }}" >> "$GITHUB_ENV"
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            echo "VERSION_NAME=${GITHUB_REF_NAME#v}" >> "$GITHUB_ENV"
+          else
+            echo "VERSION_NAME=0.1.${{ github.run_number }}-dev" >> "$GITHUB_ENV"
+          fi
+      - name: Build
+        env:
+          CONTENT_URL: ${{ vars.CONTENT_URL }}
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon assembleDebug assembleRelease
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CueToCare-${{ env.VERSION_NAME }}
+          path: app/build/outputs/apk/**/*.apk
+      - name: Publish GitHub release (tags only)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: app/build/outputs/apk/release/*.apk
+          generate_release_notes: true

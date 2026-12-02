@@ -1,0 +1,839 @@
+[
+ {
+  "n": 89,
+  "cat": "PPT",
+  "subj": "Dosage calculation",
+  "sub": "Gravity IV drip rate",
+  "diff": "I",
+  "type": "calc",
+  "cjf": "TA",
+  "scen": "A client is prescribed 1,000 mL of 0.9% sodium chloride IV over 8 hours. The infusion will run by gravity using tubing with a drop factor of 15 gtt/mL.",
+  "stem": "How many drops per minute should the nurse set? Record your answer as a whole number.",
+  "resp": {
+   "unit": "gtt/min",
+   "rounding": "nearest whole number"
+  },
+  "key": {
+   "value": 31,
+   "tolerance": 0
+  },
+  "rc": "Drops per minute = (volume in mL x drop factor) / time in minutes. (1,000 mL x 15 gtt/mL) / 480 min = 31.25, rounded to 31 gtt/min.",
+  "ri": {
+   "common_error_125": "125 is the rate in mL/h, not gtt/min.",
+   "common_error_2": "2 gtt/min results from dividing mL/h by 60 without applying the drop factor.",
+   "common_error_500": "Forgetting to convert hours to minutes gives an answer far too high."
+  },
+  "int": "Count drops for a full minute and recheck the rate regularly, because gravity infusions can change with position.",
+  "pri": "Accurate fluid delivery.",
+  "safe": "Use an electronic pump when precise rates are needed or per policy.",
+  "know": "Macrodrip sets are commonly 10, 15, or 20 gtt/mL. Microdrip sets are 60 gtt/mL.",
+  "take": "gtt/min = mL x drop factor / minutes.",
+  "refs": [
+   "NCSBN-TP-2026"
+  ],
+  "formula": "round(1000*15/480)"
+ },
+ {
+  "n": 90,
+  "cat": "PPT",
+  "subj": "Dosage calculation",
+  "sub": "Weight-based heparin infusion",
+  "diff": "A",
+  "type": "calc",
+  "cjf": "TA",
+  "scen": "A client weighing 80 kg is prescribed a heparin infusion at 18 units/kg/h per the facility's weight-based protocol. The premixed bag contains 25,000 units of heparin in 500 mL.",
+  "stem": "At what rate in mL/h should the nurse program the infusion pump? Record your answer to one decimal place.",
+  "resp": {
+   "unit": "mL/h",
+   "rounding": "one decimal place"
+  },
+  "key": {
+   "value": 28.8,
+   "tolerance": 0
+  },
+  "rc": "Dose: 18 units/kg/h x 80 kg = 1,440 units/h. Concentration: 25,000 units / 500 mL = 50 units/mL. Rate: 1,440 units/h / 50 units/mL = 28.8 mL/h.",
+  "ri": {
+   "common_error_14_4": "14.4 mL/h results from using a concentration of 100 units/mL.",
+   "common_error_1440": "1,440 is the dose in units/h, not the rate in mL/h.",
+   "common_error_36": "36 mL/h results from using 40 units/mL as the concentration."
+  },
+  "int": "Use a smart pump drug library and have the calculation and pump settings independently verified per policy.",
+  "pri": "Correct dosing of a high-alert anticoagulant.",
+  "safe": "Monitor aPTT or anti-Xa levels as prescribed, and watch for bleeding.",
+  "know": "Heparin is on the ISMP high-alert medication list. The antidote for heparin is protamine sulfate.",
+  "take": "Dose (units/h) / concentration (units/mL) = mL/h.",
+  "refs": [
+   "ISMP-HAM-2024"
+  ],
+  "flags": [
+   "protocol_values_are_item_specific"
+  ],
+  "formula": "round((18*80)/(25000/500),1)"
+ },
+ {
+  "n": 91,
+  "cat": "SIPC",
+  "subj": "Injury prevention",
+  "sub": "Fall with head strike on anticoagulant",
+  "diff": "E",
+  "type": "bowtie",
+  "cjf": "PH",
+  "scen": "A 79-year-old client taking apixaban for atrial fibrillation was found on the floor beside the bed 2 hours ago and reports hitting their head. Now the client is drowsy, reports a severe headache, and has vomited twice. Right pupil is 5 mm and sluggish; left pupil is 3 mm and brisk. BP 168/92 mm Hg, HR 58/min, RR 14/min.",
+  "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client's progress.",
+  "resp": {
+   "conditions": {
+    "C1": "Intracranial hemorrhage",
+    "C2": "Hypoglycemia",
+    "C3": "Orthostatic hypotension",
+    "C4": "Delirium from a urinary tract infection"
+   },
+   "actions": {
+    "A1": "Notify the provider immediately and prepare the client for an emergency head CT",
+    "A2": "Elevate the head of the bed 30 degrees with the head in a neutral, midline position",
+    "A3": "Give the scheduled evening dose of apixaban",
+    "A4": "Place the client flat with legs elevated",
+    "A5": "Give acetaminophen and reassess in 4 hours"
+   },
+   "parameters": {
+    "P1": "Level of consciousness using the Glasgow Coma Scale",
+    "P2": "Pupil size and reaction to light",
+    "P3": "Bowel sounds",
+    "P4": "Serum lipid levels",
+    "P5": "Urine specific gravity"
+   }
+  },
+  "key": {
+   "condition": "C1",
+   "actions": [
+    "A1",
+    "A2"
+   ],
+   "parameters": [
+    "P1",
+    "P2"
+   ]
+  },
+  "rc": "A head strike while on an anticoagulant, followed by decreasing consciousness, severe headache, vomiting, and an unequal sluggish pupil, strongly suggests intracranial hemorrhage with rising intracranial pressure. Widening pulse pressure with a slowing heart rate is a late warning sign. The nurse must notify the provider for emergency imaging and possible anticoagulant reversal and position the head to promote venous drainage. Level of consciousness and pupils are the most sensitive bedside indicators of neurologic decline.",
+  "ri": {
+   "C2": "Hypoglycemia does not explain unequal pupils or a head strike pattern.",
+   "C3": "Orthostatic hypotension may have caused the fall but does not explain the neurologic findings and high BP.",
+   "C4": "Delirium does not cause a unilateral fixed or sluggish pupil.",
+   "A3": "Giving more anticoagulant could worsen bleeding.",
+   "A4": "Lying flat with legs elevated increases intracranial pressure.",
+   "A5": "Waiting 4 hours delays emergency treatment.",
+   "P3": "Bowel sounds do not reflect neurologic status.",
+   "P4": "Lipid levels are not relevant to this emergency.",
+   "P5": "Urine specific gravity does not track intracranial pressure."
+  },
+  "int": "Hold anticoagulants, maintain the airway, keep the client NPO, and prepare for reversal as prescribed.",
+  "pri": "Recognize rising intracranial pressure early.",
+  "safe": "Older adults on anticoagulants need a low threshold for imaging after any head strike. Many fall protocols require neuro checks after every unwitnessed fall.",
+  "know": "Cushing's triad (late sign of high ICP): hypertension with widening pulse pressure, bradycardia, irregular respirations.",
+  "take": "Fall + anticoagulant + change in consciousness or pupils = emergency.",
+  "refs": [
+   "AHRQ-FALLS-2013",
+   "ISMP-HAM-2024"
+  ]
+ },
+ {
+  "n": 92,
+  "cat": "PPT",
+  "subj": "Adverse drug effects",
+  "sub": "Opioid-induced respiratory depression",
+  "diff": "A",
+  "type": "bowtie",
+  "cjf": "PH",
+  "scen": "A client 1 day after abdominal surgery is using a hydromorphone patient-controlled analgesia (PCA) pump. The family has been pressing the button while the client sleeps. The nurse finds the client difficult to arouse with RR 8/min and shallow, SpO2 87% on room air, and pinpoint pupils.",
+  "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client's progress.",
+  "resp": {
+   "conditions": {
+    "C1": "Opioid-induced respiratory depression",
+    "C2": "Pulmonary embolism",
+    "C3": "Hypovolemic shock",
+    "C4": "Atelectasis"
+   },
+   "actions": {
+    "A1": "Stop the PCA infusion",
+    "A2": "Give naloxone as prescribed while stimulating the client and supporting ventilation",
+    "A3": "Encourage the family to continue pressing the button for pain control",
+    "A4": "Give a dose of oral oxycodone",
+    "A5": "Place the client in a flat supine position"
+   },
+   "parameters": {
+    "P1": "Respiratory rate and depth",
+    "P2": "Level of sedation",
+    "P3": "Serum sodium",
+    "P4": "Bowel sounds",
+    "P5": "Urine color"
+   }
+  },
+  "key": {
+   "condition": "C1",
+   "actions": [
+    "A1",
+    "A2"
+   ],
+   "parameters": [
+    "P1",
+    "P2"
+   ]
+  },
+  "rc": "Excess sedation, slow shallow breathing, hypoxemia, and pinpoint pupils in a client receiving opioids by PCA (with 'PCA by proxy') indicate opioid-induced respiratory depression. Stopping the opioid and giving naloxone reverse it. Respiratory status and sedation level must be monitored closely, because naloxone's effect can wear off before the opioid's.",
+  "ri": {
+   "C2": "Pulmonary embolism typically causes a fast respiratory rate, not RR 8 with pinpoint pupils.",
+   "C3": "Hypovolemic shock causes tachycardia and hypotension, not opioid toxidrome.",
+   "C4": "Atelectasis does not cause pinpoint pupils or severe sedation.",
+   "A3": "PCA by proxy bypasses the built-in safety of the PCA.",
+   "A4": "More opioid would worsen respiratory depression.",
+   "A5": "A flat position may worsen ventilation. Raise the head of the bed if possible.",
+   "P3": "Serum sodium is not a key parameter here.",
+   "P4": "Bowel sounds are not the priority parameter.",
+   "P5": "Urine color is not a key parameter here."
+  },
+  "int": "Teach the family that only the client should press the PCA button. Report to the provider and reassess pain management.",
+  "pri": "Restore adequate ventilation.",
+  "safe": "Sedation usually increases before respiratory depression. Use a sedation scale such as POSS when giving opioids.",
+  "know": "Opioids are high-alert medications. Naloxone may need to be repeated.",
+  "take": "PCA by proxy is dangerous. Stop the opioid, give naloxone, monitor breathing and sedation.",
+  "refs": [
+   "ISMP-HAM-2024"
+  ]
+ },
+ {
+  "n": 93,
+  "cat": "RRP",
+  "subj": "Postoperative complications",
+  "sub": "Hemorrhage trend",
+  "diff": "A",
+  "type": "trend",
+  "cjf": "RC",
+  "scen": "A client is 6 hours out from an open abdominal hysterectomy.",
+  "exh": {
+   "title": "Vital signs and intake/output",
+   "columns": [
+    "Time",
+    "HR (/min)",
+    "BP (mm Hg)",
+    "RR (/min)",
+    "Temp (°C)",
+    "Urine output (mL/h)",
+    "Pain (0-10)"
+   ],
+   "rows": [
+    [
+     "0800",
+     "84",
+     "128/78",
+     "16",
+     "36.9",
+     "60",
+     "4"
+    ],
+    [
+     "1000",
+     "96",
+     "118/74",
+     "18",
+     "37.0",
+     "45",
+     "4"
+    ],
+    [
+     "1200",
+     "108",
+     "104/70",
+     "22",
+     "37.1",
+     "25",
+     "4"
+    ],
+    [
+     "1400",
+     "122",
+     "92/64",
+     "24",
+     "37.1",
+     "15",
+     "4"
+    ]
+   ],
+   "labs": [
+    [
+     "Hemoglobin 0600",
+     "12.1 g/dL"
+    ],
+    [
+     "Hemoglobin 1400",
+     "9.4 g/dL"
+    ]
+   ]
+  },
+  "stem": "Which findings indicate that the client's condition is worsening? Select all that apply.",
+  "resp": {
+   "format": "mr",
+   "options": {
+    "A": "Heart rate trend",
+    "B": "Blood pressure trend",
+    "C": "Respiratory rate trend",
+    "D": "Urine output trend",
+    "E": "Hemoglobin change",
+    "F": "Temperature trend",
+    "G": "Pain score trend"
+   }
+  },
+  "key": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "rc": "Rising heart rate and respiratory rate, falling blood pressure with a narrowing pulse pressure, falling urine output, and a hemoglobin drop of 2.7 g/dL together point to hypovolemia from postoperative bleeding.",
+  "ri": {
+   "F": "Temperature is stable and normal.",
+   "G": "Pain is unchanged and does not by itself indicate worsening."
+  },
+  "int": "Notify the provider urgently with an SBAR report, assess the incision and pad count, ensure IV access, and anticipate fluids and blood products.",
+  "pri": "Recognize hemorrhage before decompensation.",
+  "safe": "Hypotension is a late sign of hypovolemia. Tachycardia and low urine output usually appear first.",
+  "know": "Urine output below about 0.5 mL/kg/h suggests inadequate kidney perfusion.",
+  "take": "Look at the trend, not one value. HR up, BP down, urine down, Hgb down = bleeding.",
+  "refs": [
+   "NCSBN-TP-2026"
+  ]
+ },
+ {
+  "n": 94,
+  "cat": "PHA",
+  "subj": "Cardiovascular",
+  "sub": "Heart failure trend",
+  "diff": "A",
+  "type": "trend",
+  "cjf": "EO",
+  "scen": "A client admitted with heart failure has been receiving oral furosemide for 3 days.",
+  "exh": {
+   "title": "Daily flow sheet",
+   "columns": [
+    "Finding",
+    "Day 1",
+    "Day 2",
+    "Day 3"
+   ],
+   "rows": [
+    [
+     "Weight (kg)",
+     "82.0",
+     "83.1",
+     "84.4"
+    ],
+    [
+     "Intake (mL/24 h)",
+     "2,100",
+     "2,300",
+     "2,400"
+    ],
+    [
+     "Output (mL/24 h)",
+     "1,600",
+     "1,400",
+     "1,200"
+    ],
+    [
+     "Lung sounds",
+     "Clear",
+     "Fine crackles in bases",
+     "Crackles to mid-lung fields"
+    ],
+    [
+     "SpO2 on room air",
+     "96%",
+     "94%",
+     "91%"
+    ],
+    [
+     "Heart rate (/min)",
+     "78",
+     "80",
+     "78"
+    ]
+   ]
+  },
+  "stem": "For each finding, select whether it is improving, worsening, or unchanged.",
+  "resp": {
+   "format": "matrix",
+   "rows": {
+    "R1": "Weight",
+    "R2": "Net fluid balance",
+    "R3": "Lung sounds",
+    "R4": "Oxygen saturation",
+    "R5": "Heart rate"
+   },
+   "cols": {
+    "C1": "Improving",
+    "C2": "Worsening",
+    "C3": "Unchanged"
+   },
+   "mode": "single"
+  },
+  "key": {
+   "R1": "C2",
+   "R2": "C2",
+   "R3": "C2",
+   "R4": "C2",
+   "R5": "C3"
+  },
+  "rc": "Weight increased 2.4 kg in 2 days, net fluid balance became more positive each day (+500, +900, +1,200 mL), crackles spread upward, and SpO2 fell. These show worsening fluid overload despite diuretic therapy. Heart rate stayed about the same.",
+  "ri": {
+   "R1": "Weight is rising, not improving or stable.",
+   "R2": "Net balance is increasingly positive, which is worsening.",
+   "R3": "Crackles progressing upward show worsening congestion.",
+   "R4": "Falling SpO2 is worsening.",
+   "R5": "Heart rate varied by only 2 beats/min, which is unchanged rather than improving or worsening."
+  },
+  "int": "Report to the provider, anticipate a change to IV diuretics, and reassess sodium and fluid intake.",
+  "pri": "Evaluate whether treatment is working.",
+  "safe": "Check potassium with loop diuretic use.",
+  "know": "About 1 L of retained fluid adds about 1 kg of body weight.",
+  "take": "Daily weight is the best indicator of fluid status in heart failure.",
+  "refs": [
+   "NCSBN-TP-2026"
+  ]
+ },
+ {
+  "n": 95,
+  "cat": "RRP",
+  "subj": "Sepsis",
+  "sub": "Recognizing cues in postoperative sepsis",
+  "diff": "I",
+  "type": "highlight",
+  "cjf": "RC",
+  "case": {
+   "id": "CS-0001",
+   "item": 1
+  },
+  "scen": "CASE CS-0001. A 72-year-old client is on postoperative day 2 after a total knee arthroplasty. History: type 2 diabetes treated with metformin, hypertension. An indwelling urinary catheter was placed in the operating room and is still in place.",
+  "exh": {
+   "title": "Nurse's note, 0700 (POD 2)",
+   "columns": [
+    "Finding",
+    "POD 1 (0700)",
+    "POD 2 (0700)"
+   ],
+   "rows": [
+    [
+     "Temp",
+     "37.2 °C",
+     "38.9 °C (102 °F)"
+    ],
+    [
+     "HR",
+     "82/min",
+     "116/min"
+    ],
+    [
+     "RR",
+     "16/min",
+     "24/min"
+    ],
+    [
+     "BP",
+     "136/78 mm Hg",
+     "94/56 mm Hg"
+    ],
+    [
+     "SpO2 (room air)",
+     "97%",
+     "94%"
+    ]
+   ]
+  },
+  "stem": "Click to highlight the findings in the 0700 nurse's note that require immediate follow-up.",
+  "resp": {
+   "segments": {
+    "S1": "Client is newly confused to time and place.",
+    "S2": "Skin is warm and flushed.",
+    "S3": "Urine in the drainage bag is cloudy with sediment and a strong odor.",
+    "S4": "Urine output is 80 mL over the past 4 hours.",
+    "S5": "Surgical dressing is dry and intact.",
+    "S6": "Right calf is soft and nontender.",
+    "S7": "Client rates knee pain 3 out of 10."
+   }
+  },
+  "key": [
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "rc": "New confusion, warm flushed skin, cloudy foul-smelling urine, and urine output of only 20 mL/h, together with fever, tachycardia, tachypnea, and hypotension, are cues of a systemic response to infection with poor perfusion.",
+  "ri": {
+   "S5": "A dry intact dressing makes a surgical site source less likely.",
+   "S6": "A soft, nontender calf is a reassuring finding for deep vein thrombosis.",
+   "S7": "Mild pain is expected on POD 2."
+  },
+  "int": "Report the findings immediately using SBAR and begin the facility's sepsis screening tool.",
+  "pri": "Early recognition of sepsis.",
+  "safe": "Acute confusion in older adults may be the first sign of infection.",
+  "know": "qSOFA-type cues (RR 22 or higher, altered mentation, systolic BP 100 or lower) suggest high risk but are not recommended as a single screening tool by SSC.",
+  "take": "New confusion + fever + tachycardia + low BP = think sepsis.",
+  "refs": [
+   "SSC-2026"
+  ]
+ },
+ {
+  "n": 96,
+  "cat": "PHA",
+  "subj": "Sepsis",
+  "sub": "Analyzing cues",
+  "diff": "A",
+  "type": "matrix",
+  "cjf": "AC",
+  "case": {
+   "id": "CS-0001",
+   "item": 2
+  },
+  "scen": "CASE CS-0001 (continued). Laboratory results at 0730.",
+  "exh": {
+   "title": "Laboratory results",
+   "columns": [
+    "Test",
+    "POD 1",
+    "POD 2 (0730)"
+   ],
+   "rows": [
+    [
+     "WBC (x10^3/µL)",
+     "9.8",
+     "16.2"
+    ],
+    [
+     "Lactate (mmol/L)",
+     "-",
+     "3.1"
+    ],
+    [
+     "Hemoglobin (g/dL)",
+     "11.9",
+     "11.6"
+    ],
+    [
+     "Creatinine (mg/dL)",
+     "0.9",
+     "1.6"
+    ],
+    [
+     "Glucose (mg/dL)",
+     "148",
+     "212"
+    ]
+   ]
+  },
+  "stem": "For each finding, specify whether it is consistent with sepsis, acute postoperative hemorrhage, or both. Each finding may support more than 1 condition.",
+  "resp": {
+   "rows": {
+    "R1": "Heart rate 116/min",
+    "R2": "Blood pressure 94/56 mm Hg",
+    "R3": "Temperature 38.9 °C",
+    "R4": "WBC 16.2 x10^3/µL",
+    "R5": "Cloudy, foul-smelling urine",
+    "R6": "Lactate 3.1 mmol/L"
+   },
+   "cols": {
+    "C1": "Sepsis",
+    "C2": "Acute postoperative hemorrhage"
+   },
+   "mode": "multi"
+  },
+  "key": {
+   "R1": [
+    "C1",
+    "C2"
+   ],
+   "R2": [
+    "C1",
+    "C2"
+   ],
+   "R3": [
+    "C1"
+   ],
+   "R4": [
+    "C1"
+   ],
+   "R5": [
+    "C1"
+   ],
+   "R6": [
+    "C1",
+    "C2"
+   ]
+  },
+  "rc": "Tachycardia, hypotension, and raised lactate reflect poor perfusion, which occurs in both sepsis and hemorrhage. Fever, leukocytosis, and cloudy foul urine point specifically to infection. The stable hemoglobin argues against hemorrhage.",
+  "ri": {
+   "R1": "Tachycardia is a compensatory response in both conditions.",
+   "R2": "Hypotension can result from vasodilation (sepsis) or volume loss (hemorrhage).",
+   "R3": "Fever is a sign of infection, not hemorrhage.",
+   "R4": "Leukocytosis suggests infection.",
+   "R5": "Cloudy, foul urine suggests a urinary source of infection.",
+   "R6": "Lactate rises with tissue hypoperfusion from either cause."
+  },
+  "int": "Compare current data with baseline to separate expected postoperative changes from new problems.",
+  "pri": "Identify the most likely cause of the deterioration.",
+  "safe": "Rising creatinine suggests acute kidney injury from poor perfusion.",
+  "know": "Lactate above 2 mmol/L is a marker of hypoperfusion. Above 4 mmol/L is especially concerning.",
+  "take": "Shared cues point to shock. Fever, WBC, and source cues point to sepsis.",
+  "refs": [
+   "SSC-2026"
+  ]
+ },
+ {
+  "n": 97,
+  "cat": "PHA",
+  "subj": "Sepsis",
+  "sub": "Prioritizing hypotheses",
+  "diff": "I",
+  "type": "cloze",
+  "cjf": "PH",
+  "case": {
+   "id": "CS-0001",
+   "item": 3
+  },
+  "scen": "CASE CS-0001 (continued). The nurse reviews all assessment and laboratory data.",
+  "stem": "Complete the sentence by selecting from the lists of options.",
+  "resp": {
+   "template": "The client is most likely experiencing {{B1}} from {{B2}}, as shown by {{B3}}.",
+   "blanks": {
+    "B1": {
+     "a": "sepsis",
+     "b": "pulmonary embolism",
+     "c": "postoperative hemorrhage"
+    },
+    "B2": {
+     "a": "a catheter-associated urinary tract infection",
+     "b": "a surgical site infection",
+     "c": "aspiration pneumonia"
+    },
+    "B3": {
+     "a": "fever, leukocytosis, and cloudy foul-smelling urine",
+     "b": "a dry, intact dressing and soft calf",
+     "c": "an SpO2 of 94%"
+    }
+   }
+  },
+  "key": {
+   "B1": "a",
+   "B2": "a",
+   "B3": "a"
+  },
+  "rc": "Signs of infection plus organ dysfunction (confusion, hypotension, high lactate, rising creatinine) indicate sepsis. A catheter in place for 2 days with cloudy foul urine points to a urinary source.",
+  "ri": {
+   "B1.b": "PE would not explain fever, leukocytosis, and cloudy urine.",
+   "B1.c": "Stable hemoglobin argues against hemorrhage.",
+   "B2.b": "The dressing is dry and intact, so a surgical site source is less likely.",
+   "B2.c": "There are no respiratory findings such as cough or crackles pointing to pneumonia.",
+   "B3.b": "These are reassuring findings, not evidence of sepsis.",
+   "B3.c": "An SpO2 of 94% alone does not identify the source."
+  },
+  "int": "Communicate the suspected source to the provider to guide cultures and antibiotics.",
+  "pri": "Identify the most urgent and most likely problem.",
+  "safe": "Remove urinary catheters as soon as they are no longer needed.",
+  "know": "Sepsis is life-threatening organ dysfunction caused by a dysregulated host response to infection.",
+  "take": "Infection signs + organ dysfunction = sepsis.",
+  "refs": [
+   "SSC-2026",
+   "CDC-ISOLATION-2007"
+  ]
+ },
+ {
+  "n": 98,
+  "cat": "PPT",
+  "subj": "Sepsis",
+  "sub": "Generating solutions",
+  "diff": "A",
+  "type": "mr",
+  "cjf": "GS",
+  "case": {
+   "id": "CS-0001",
+   "item": 4
+  },
+  "scen": "CASE CS-0001 (continued). The provider has been notified and is entering prescriptions.",
+  "stem": "Which prescriptions should the nurse anticipate? Select all that apply.",
+  "resp": {
+   "options": {
+    "A": "Blood cultures before the first antibiotic dose, if this does not cause a substantial delay",
+    "B": "Broad-spectrum IV antibiotic as soon as possible",
+    "C": "IV crystalloid fluid bolus",
+    "D": "Repeat lactate measurement",
+    "E": "Urine culture collected from the catheter sampling port",
+    "F": "Fluid restriction to 1 L per day",
+    "G": "Urine culture collected from the drainage bag"
+   }
+  },
+  "key": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "rc": "Sepsis management includes cultures before antibiotics when they do not delay treatment, early broad-spectrum antibiotics, IV fluid resuscitation for hypoperfusion, and repeat lactate to guide resuscitation. A urine culture should be taken from the sampling port using aseptic technique.",
+  "ri": {
+   "F": "Fluid restriction would worsen hypoperfusion in sepsis.",
+   "G": "Urine in the drainage bag is stagnant and contaminated and will give inaccurate culture results."
+  },
+  "int": "Prepare IV access, obtain cultures, and give antibiotics promptly once prescribed.",
+  "pri": "Early antibiotics and perfusion support.",
+  "safe": "Monitor for fluid overload during resuscitation, especially in older adults.",
+  "know": "SSC-2026 suggests balanced crystalloids over 0.9% saline for initial resuscitation.",
+  "take": "Cultures, antibiotics fast, fluids, repeat lactate.",
+  "refs": [
+   "SSC-2026"
+  ],
+  "flags": [
+   "sme_verify_against_SSC-2026_full_text"
+  ]
+ },
+ {
+  "n": 99,
+  "cat": "PHA",
+  "subj": "Sepsis",
+  "sub": "Taking action",
+  "diff": "E",
+  "type": "matrix",
+  "cjf": "TA",
+  "case": {
+   "id": "CS-0001",
+   "item": 5
+  },
+  "scen": "CASE CS-0001 (continued). Prescriptions have been received for blood cultures, an IV antibiotic, an IV fluid bolus, acetaminophen for fever, and repeat lactate in 2 hours. The client's scheduled medications include metformin.",
+  "stem": "For each nursing action, specify whether it is indicated or not indicated at this time.",
+  "resp": {
+   "rows": {
+    "R1": "Draw blood cultures, then start the antibiotic without delay",
+    "R2": "Start the IV fluid bolus",
+    "R3": "Delay the antibiotic until blood culture results are reported",
+    "R4": "Increase the frequency of vital sign and mental status checks",
+    "R5": "Give the scheduled metformin dose",
+    "R6": "Give acetaminophen as prescribed"
+   },
+   "cols": {
+    "C1": "Indicated",
+    "C2": "Not indicated"
+   },
+   "mode": "single"
+  },
+  "key": {
+   "R1": "C1",
+   "R2": "C1",
+   "R3": "C2",
+   "R4": "C1",
+   "R5": "C2",
+   "R6": "C1"
+  },
+  "rc": "Cultures should be drawn and antibiotics started quickly. Fluids and closer monitoring support perfusion and early detection of decline. Acetaminophen treats fever. Metformin should be held and clarified with the provider because the client has acute kidney injury and elevated lactate, which increase the risk of metformin-associated lactic acidosis.",
+  "ri": {
+   "R1": "This is indicated; cultures followed promptly by antibiotics is the correct sequence.",
+   "R2": "This is indicated; fluids treat hypoperfusion.",
+   "R3": "Culture results take 24 hours or more. Delaying antibiotics increases mortality.",
+   "R4": "This is indicated; the client is at risk for rapid deterioration.",
+   "R5": "Metformin is generally held during acute illness with reduced kidney function or hypoperfusion. The nurse holds it and contacts the provider.",
+   "R6": "This is indicated; acetaminophen is prescribed for fever."
+  },
+  "int": "Document times of cultures and first antibiotic dose.",
+  "pri": "Do not delay antibiotics.",
+  "safe": "Monitor blood glucose. Stress hyperglycemia is common in sepsis.",
+  "know": "Metformin is cleared by the kidneys. Accumulation increases the risk of lactic acidosis.",
+  "take": "Act fast on antibiotics and fluids. Hold metformin when kidneys and perfusion are failing.",
+  "refs": [
+   "SSC-2026",
+   "ADA-SOC-2026-S6"
+  ]
+ },
+ {
+  "n": 100,
+  "cat": "PHA",
+  "subj": "Sepsis",
+  "sub": "Evaluating outcomes",
+  "diff": "A",
+  "type": "matrix",
+  "cjf": "EO",
+  "case": {
+   "id": "CS-0001",
+   "item": 6
+  },
+  "scen": "CASE CS-0001 (continued). Six hours after treatment began, the nurse reassesses the client.",
+  "exh": {
+   "title": "Reassessment at 1300",
+   "columns": [
+    "Finding",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Mean arterial pressure",
+     "76 mm Hg"
+    ],
+    [
+     "Heart rate",
+     "96/min"
+    ],
+    [
+     "Lactate",
+     "1.6 mmol/L"
+    ],
+    [
+     "Mental status",
+     "Oriented to person, place, and time"
+    ],
+    [
+     "Urine output",
+     "20 mL/h for the past 2 hours"
+    ],
+    [
+     "Lung sounds",
+     "New crackles in both bases; SpO2 90% on room air"
+    ]
+   ]
+  },
+  "stem": "For each finding, specify whether it indicates that treatment has been effective or ineffective.",
+  "resp": {
+   "rows": {
+    "R1": "Mean arterial pressure 76 mm Hg",
+    "R2": "Heart rate 96/min",
+    "R3": "Lactate 1.6 mmol/L",
+    "R4": "Oriented to person, place, and time",
+    "R5": "Urine output 20 mL/h for 2 hours",
+    "R6": "New bibasilar crackles with SpO2 90%"
+   },
+   "cols": {
+    "C1": "Effective",
+    "C2": "Ineffective"
+   },
+   "mode": "single"
+  },
+  "key": {
+   "R1": "C1",
+   "R2": "C1",
+   "R3": "C1",
+   "R4": "C1",
+   "R5": "C2",
+   "R6": "C2"
+  },
+  "rc": "A MAP at or above 65 mm Hg, a falling heart rate, normalizing lactate, and resolved confusion show improved perfusion. Low urine output shows the kidneys are still poorly perfused. New crackles with falling SpO2 suggest fluid overload, which needs prompt reporting.",
+  "ri": {
+   "R1": "A MAP of 76 meets the common target of 65 or higher, so it reflects effective treatment.",
+   "R2": "Heart rate fell from 116 to 96, showing improvement.",
+   "R3": "Lactate fell from 3.1 to 1.6, showing improved tissue perfusion.",
+   "R4": "Return to baseline mental status indicates improved cerebral perfusion.",
+   "R5": "Urine output below about 0.5 mL/kg/h shows treatment has not yet restored kidney perfusion.",
+   "R6": "New crackles and hypoxemia are a complication of fluid resuscitation, not a sign of effective treatment."
+  },
+  "int": "Report the low urine output and respiratory changes. Anticipate a reassessment of fluid strategy and oxygen therapy.",
+  "pri": "Evaluate response and detect complications.",
+  "safe": "Older adults with cardiac or renal disease are at higher risk of fluid overload.",
+  "know": "SSC-2026 suggests active fluid removal after the acute resuscitation phase when appropriate.",
+  "take": "Evaluate every goal. Improvement in some does not mean all are met.",
+  "refs": [
+   "SSC-2026"
+  ]
+ }
+]
