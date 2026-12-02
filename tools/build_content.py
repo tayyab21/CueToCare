@@ -9,7 +9,7 @@ that download content know there is something new.
 """
 import json, os, subprocess, sys
 
-CONTENT_VERSION = 2
+CONTENT_VERSION = 3
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BANK = os.path.join(ROOT, "question-bank")
 OUT = [os.path.join(ROOT, "content", "questions.json"),
