@@ -43,7 +43,7 @@ tools/build_content.py   turns the question bank into the app's questions.json
 ## Getting the APK
 
 - **Every push to `main`:** open the repo's **Actions** tab → latest "Build CueToCare" run → download the `CueToCare-…` artifact (zip containing the APK).
-- **Releases:** push a tag such as `v0.1.0` (`git tag v0.1.0 && git push --tags`). The APK is attached to a GitHub Release.
+- **Releases:** every push to `main` publishes a beta release with the APK attached (see the repo's **Releases** page). Pushing a tag such as `v1.0.0` publishes a full release.
 
 Install on a phone: open the APK and allow "Install unknown apps" for your browser or file manager.
 
